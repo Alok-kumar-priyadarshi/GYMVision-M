@@ -1,0 +1,55 @@
+.demo {
+  display: grid;
+  gap: 16px;
+}
+
+.stage {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--color-stage);
+  color: var(--color-on-stage);
+}
+
+.stage canvas {
+  display: block;
+  width: 100%;
+}
+
+.count {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  text-align: right;
+}
+
+.count small {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+.correct,
+.wrong {
+  min-height: 3.4em;
+  margin: 0;
+  padding: 14px 20px;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.correct {
+  color: #4ade80;
+}
+
+.wrong {
+  color: #ff8a8a;
+}

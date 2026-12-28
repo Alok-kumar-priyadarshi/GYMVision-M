@@ -1,0 +1,54 @@
+.form {
+  display: grid;
+  gap: 16px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.form > h1,
+.form > p {
+  margin: 0;
+}
+
+.form > button {
+  justify-self: start;
+}
+
+.numbers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.choices {
+  display: grid;
+  gap: 22px;
+}
+
+/* A legend sits on the edge of its fieldset. This moves it inside. */
+.legend {
+  float: left;
+  width: 100%;
+}
+
+.areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  clear: both;
+}
+
+.areas button {
+  text-transform: capitalize;
+}
+
+.check {
+  display: flex;
+  align-items: start;
+  gap: 12px;
+}
+
+.notice {
+  margin: 12px 0 0;
+  font-weight: 600;
+}

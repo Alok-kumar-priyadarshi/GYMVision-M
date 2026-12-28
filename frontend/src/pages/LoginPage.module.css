@@ -1,0 +1,12 @@
+.form {
+  display: grid;
+  gap: 18px;
+  max-width: 460px;
+  margin: 24px auto;
+  padding: 32px;
+}
+
+.form h1,
+.form p {
+  margin: 0;
+}

@@ -1,0 +1,31 @@
+.top {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.sets {
+  width: 100%;
+  margin: 24px 0;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.sets th,
+.sets td {
+  padding: 12px;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.sets th {
+  color: var(--color-muted);
+  font-weight: 600;
+}
+
+.sets meter {
+  width: 110px;
+  margin-right: 10px;
+  vertical-align: middle;
+}

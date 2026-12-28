@@ -1,0 +1,40 @@
+.intro {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 520px);
+  align-items: center;
+  gap: 56px;
+  padding: 16px 0 48px;
+}
+
+.intro h1 {
+  margin-bottom: 20px;
+  font-size: clamp(2.5rem, 4.4vw, 3.75rem);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.lead {
+  margin-bottom: 28px;
+  font-size: 1.2rem;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.points {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding-top: 32px;
+  border-top: 1px solid var(--color-border);
+}
+
+@media (max-width: 900px) {
+  .intro,
+  .points {
+    grid-template-columns: 1fr;
+  }
+}

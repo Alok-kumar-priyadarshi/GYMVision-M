@@ -1,0 +1,71 @@
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.filter input {
+  width: 260px;
+  background: var(--color-card);
+}
+
+.exercises {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.exercise {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  background: var(--color-card);
+  text-decoration: none;
+  transition:
+    transform 160ms,
+    border-color 160ms;
+}
+
+.exercise:hover,
+.exercise:focus-visible {
+  border-color: var(--color-accent);
+  transform: translateY(-4px);
+}
+
+.text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 16px 12px 8px;
+}
+
+.text h3 {
+  margin-bottom: 6px;
+}
+
+.text p {
+  margin-bottom: 8px;
+}
+
+.text .bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  font-weight: 600;
+}
+
+/* Looks like a button, but the whole card is the link. */
+.start {
+  padding: 8px 18px;
+  border-radius: 10px;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-family: var(--font-display);
+}

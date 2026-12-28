@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Frontend
+node_modules/
+dist/
+
+# Downloaded by scripts/get-mediapipe.mjs
+frontend/public/mediapipe/

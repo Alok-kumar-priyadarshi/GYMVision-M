@@ -1,0 +1,6 @@
+.figure {
+  display: block;
+  width: 100%;
+  border-radius: calc(var(--radius) - 4px);
+  background: var(--color-stage);
+}

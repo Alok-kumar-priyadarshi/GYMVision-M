@@ -1,0 +1,32 @@
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* The radio input is hidden, but it still works with the keyboard. */
+.option {
+  position: relative;
+  padding: 9px 18px;
+  border: 2px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-background);
+  cursor: pointer;
+  transition: border-color 120ms;
+}
+
+.option:hover {
+  border-color: var(--color-accent);
+}
+
+.option:has(:checked) {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-weight: 600;
+}
+
+.option:has(:focus-visible) {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}

@@ -1,0 +1,46 @@
+.ring {
+  position: relative;
+  width: 180px;
+  margin: 0 auto;
+}
+
+.ring circle {
+  fill: none;
+  stroke-width: 12;
+}
+
+.ring .track {
+  stroke: var(--color-border);
+}
+
+.ring .value {
+  stroke: var(--color-accent);
+  transform: rotate(-90deg);
+  transform-origin: center;
+  animation: fill 900ms ease-out;
+}
+
+@keyframes fill {
+  from {
+    stroke-dasharray: 0 400;
+  }
+}
+
+.ring p {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  margin: 0;
+  align-content: center;
+  font-family: var(--font-display);
+  font-size: 3.4rem;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+}
+
+.ring small {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+}

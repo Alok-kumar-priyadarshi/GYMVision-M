@@ -1,0 +1,14 @@
+.page {
+  display: grid;
+  gap: 16px;
+  max-width: 560px;
+}
+
+.page > h1,
+.page > p {
+  margin: 0;
+}
+
+.delete button {
+  margin-top: 16px;
+}
