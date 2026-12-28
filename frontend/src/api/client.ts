@@ -1,12 +1,14 @@
 import { clearLogin, getToken } from "./login";
 
 const env = import.meta.env;
+/** Without a "/" at the end, because every path starts with one. */
+const address = (text: string) => text.replace(/\/+$/, "");
 const URLS = {
-  auth: env.VITE_AUTH_URL ?? "http://127.0.0.1:8001",
-  profile: env.VITE_PROFILE_URL ?? "http://127.0.0.1:8002",
-  workout: env.VITE_WORKOUT_URL ?? "http://127.0.0.1:8003",
-  speech: env.VITE_SPEECH_URL ?? "http://127.0.0.1:8004",
-  instructor: env.VITE_INSTRUCTOR_URL ?? "http://127.0.0.1:8005",
+  auth: address(env.VITE_AUTH_URL ?? "http://127.0.0.1:8001"),
+  profile: address(env.VITE_PROFILE_URL ?? "http://127.0.0.1:8002"),
+  workout: address(env.VITE_WORKOUT_URL ?? "http://127.0.0.1:8003"),
+  speech: address(env.VITE_SPEECH_URL ?? "http://127.0.0.1:8004"),
+  instructor: address(env.VITE_INSTRUCTOR_URL ?? "http://127.0.0.1:8005"),
 };
 
 /**
