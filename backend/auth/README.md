@@ -49,3 +49,4 @@ Deleting an account needs the Profile, Workout and Instructor services to run.
 | `requirements-dev.txt` | The same, plus tools for tests and lint |
 | `.env.example` | Shows which settings exist. The real ones are in `.env`, which is never shared |
 | `alembic.ini` | Settings of the tool that creates the tables |
+| `vercel.json` | Settings for Vercel, such as the region |

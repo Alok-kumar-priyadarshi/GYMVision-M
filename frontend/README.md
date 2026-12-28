@@ -33,7 +33,7 @@ npm run build
 | `index.html` | The page that loads the app |
 | `package.json` | Packages and commands |
 | `package-lock.json` | The exact version of every package |
-| `vite.config.ts` | Settings of the development server |
+| `vite.config.ts` | Settings of the development server and the finished website |
 | `vercel.json` | For Vercel: every address opens `index.html`, so that a page like `/plan` can be opened directly |
 | `tsconfig.json` | Settings of TypeScript |
 | `eslint.config.js` | Rules for the code check |

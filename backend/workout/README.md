@@ -52,3 +52,4 @@ Creating a plan needs the Profile service to run.
 | `requirements-dev.txt` | The same, plus tools for tests and lint |
 | `.env.example` | Shows which settings exist. The real ones are in `.env`, which is never shared |
 | `alembic.ini` | Settings of the tool that creates the tables |
+| `vercel.json` | Settings for Vercel, such as the region |

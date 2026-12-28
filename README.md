@@ -4,6 +4,10 @@ A free exercise coach for the laptop. The camera follows your body, counts your 
 
 **The video never leaves your laptop.** The body tracking runs in the browser.
 
+## Live Link
+
+[Click Here](https://gym-vision-m-ecka.vercel.app/)
+
 ## Set it up (only once)
 
 You need Windows, Python 3.12, Node.js and PostgreSQL 18.
@@ -99,14 +103,16 @@ Every service and the frontend is its own Vercel project, so there are six. Each
 - The services run in Cleveland (`cle1`), next to the Neon database in Ohio. If the database is in another region, change `regions` in the `vercel.json` files.
 - After changing a variable, deploy that project again.
 - A new database first needs `alembic upgrade head` in every service that has one.
+- After a break, the voice needs some seconds, because Speech has to download its model again. Until then, the app shows the text.
 
 ## How it works
 
 1. You enter your details, and the app creates an exercise plan.
 2. During the workout, the browser finds your body in the camera picture. Rules for each exercise count the reps and find mistakes.
-3. The result is saved, and a coach gives you short feedback.
+3. The Speech service turns each correction into audio with a small AI model, and the browser plays it.
+4. The result is saved, and a coach gives you short feedback.
 
-Built with React, TypeScript, MediaPipe, FastAPI and PostgreSQL.
+Built with React, TypeScript, MediaPipe, FastAPI, PostgreSQL and two AI models: Kitten TTS from Hugging Face for the voice, and gpt-oss-120b at Groq for the feedback.
 
 ## Folders
 
@@ -119,4 +125,4 @@ Every folder has its own README. Start with [frontend](frontend/README.md) or [b
 
 ## State
 
-The whole app works locally. The accuracy of the exercises has not been measured with people yet. GYMVision is not medical advice.
+The app is online and also runs on a laptop. The accuracy of the exercises has not been measured with people yet. GYMVision is not medical advice.

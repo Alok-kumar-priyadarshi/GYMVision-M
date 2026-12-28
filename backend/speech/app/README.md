@@ -6,7 +6,7 @@
 | `config.py` | Reads the settings from `.env` |
 | `security.py` | Checks the login token |
 | `routes.py` | The endpoints |
-| `synthesizer.py` | Loads the model and creates the audio |
+| `synthesizer.py` | Downloads and loads the model, and creates the audio |
 
 A request goes from `routes.py` to `synthesizer.py`. Sentences that were created before come from memory.
 
