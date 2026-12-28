@@ -1,6 +1,6 @@
 # Speech service
 
-Turns a sentence into spoken audio (MP3). It uses the free Kokoro model from Hugging Face, which runs on this computer. This service has no database.
+Turns a sentence into spoken audio (MP3). It uses the free Kitten TTS Nano model from Hugging Face, which runs inside this service. This service has no database.
 
 | Endpoint | What it does |
 |---|---|
@@ -26,7 +26,7 @@ In this folder:
 
 Open http://localhost:8004/docs to try it.
 
-This service needs no other service. If the model is missing, `.venv\Scripts\python -m app.synthesizer` downloads it (about 92 MB).
+This service needs no other service. If the model is missing, `.venv\Scripts\python -m app.synthesizer` downloads it (about 28 MB).
 
 ## Check it
 

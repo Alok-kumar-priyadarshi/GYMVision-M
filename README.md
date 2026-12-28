@@ -45,7 +45,7 @@ py -3.12 -m venv .venv
 .venv\Scripts\python -m alembic upgrade head
 ```
 
-The last command creates the tables. In `backend/speech`, it is a different one, which downloads the speech model (about 92 MB):
+The last command creates the tables. In `backend/speech`, it is a different one, which downloads the speech model (about 28 MB):
 
 ```powershell
 py -3.12 -m venv .venv
@@ -90,7 +90,7 @@ Every service and the frontend is its own Vercel project, so there are six. Each
 | `backend/profile` | `JWT_SECRET`, `FRONTEND_URL`, `DATABASE_URL` |
 | `backend/workout` | `JWT_SECRET`, `FRONTEND_URL`, `DATABASE_URL`, `PROFILE_URL` |
 | `backend/instructor` | `JWT_SECRET`, `FRONTEND_URL`, `DATABASE_URL`, `WORKOUT_URL`, `GROQ_API_KEY` |
-| `backend/speech` | `JWT_SECRET`, `FRONTEND_URL`, `HF_HOME` with the value `/tmp/huggingface` |
+| `backend/speech` | `JWT_SECRET`, `FRONTEND_URL` |
 | `backend/auth` | `JWT_SECRET`, `FRONTEND_URL`, `DATABASE_URL`, `PROFILE_URL`, `WORKOUT_URL`, `INSTRUCTOR_URL` |
 | `frontend` | `VITE_AUTH_URL`, `VITE_PROFILE_URL`, `VITE_WORKOUT_URL`, `VITE_SPEECH_URL`, `VITE_INSTRUCTOR_URL` |
 
