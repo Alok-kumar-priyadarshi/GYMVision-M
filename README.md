@@ -114,9 +114,8 @@ Built with React, TypeScript, MediaPipe, FastAPI and PostgreSQL.
 |---|---|
 | `frontend/` | The website, with the body tracking |
 | `backend/` | The five services |
-| `docs/` | How everything is planned and why |
 
-Every folder has its own README. Start with [frontend](frontend/README.md), [backend](backend/README.md) or [docs](docs/README.md).
+Every folder has its own README. Start with [frontend](frontend/README.md) or [backend](backend/README.md).
 
 ## State
 

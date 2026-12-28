@@ -9,8 +9,6 @@ Accounts: register, log in and delete the account. After login, the user gets a 
 | `GET /auth/me` | The current user |
 | `POST /auth/delete-account` | Delete the account and the data in all services |
 
-Details are in the [API contracts](../../docs/05-api-contracts.md).
-
 ## Set it up (only once)
 
 Create the databases and the `.env` file as described in the [main README](../../README.md). Then, in this folder:

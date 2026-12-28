@@ -1,4 +1,4 @@
-"""Turns a profile into a plan. The rules are explained in docs/09.
+"""Turns a profile into a plan with simple rules, not with AI.
 
 There is no database and no network here, so the rules are easy to test.
 """

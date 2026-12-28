@@ -22,7 +22,7 @@ export interface StartPosition {
   hipHeight: number;
 }
 
-/** What we know about one side of the body. The names are explained in docs/07. */
+/** What we know about one side of the body. */
 export interface SideMeasurements {
   knee: number;
   hip: number;

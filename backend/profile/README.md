@@ -8,8 +8,6 @@ Personal details such as age, height, weight and goal. The Workout service uses 
 | `PUT /profile` | Create or replace the profile |
 | `DELETE /profile` | Delete it. Called by Auth when an account is deleted |
 
-Details are in the [API contracts](../../docs/05-api-contracts.md).
-
 ## Set it up (only once)
 
 Create the databases and the `.env` file as described in the [main README](../../README.md). Then, in this folder:

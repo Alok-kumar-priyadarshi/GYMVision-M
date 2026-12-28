@@ -1,6 +1,6 @@
 /*
  * The first colour is for light mode, the second one for dark mode.
- * Green and red are only used for the posture. The table is in docs/01-requirements.md.
+ * Green and red are only used for the posture.
  */
 :root {
   color-scheme: light dark;

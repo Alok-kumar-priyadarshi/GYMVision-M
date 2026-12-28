@@ -6,8 +6,6 @@ Turns a sentence into spoken audio (MP3). It uses the free Kokoro model from Hug
 |---|---|
 | `POST /speech` | A sentence in, an MP3 file out |
 
-Details are in the [API contracts](../../docs/05-api-contracts.md).
-
 ## Set it up (only once)
 
 Create the `.env` file as described in the [main README](../../README.md). Then, in this folder:

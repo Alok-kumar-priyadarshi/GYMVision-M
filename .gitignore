@@ -14,3 +14,8 @@ dist/
 
 # Downloaded by scripts/get-mediapipe.mjs
 frontend/public/mediapipe/
+
+# Only on this laptop
+docs/
+CLAUDE.md
+features.md

@@ -22,5 +22,3 @@ The heart of the app. It turns a camera picture into "3 reps done" or "Lift your
 |---|---|
 | `exercises/` | The rules of the 30 exercises |
 | `figure/` | A stick figure that shows the exercises, on the pages and in the tests |
-
-More details are in [Pose tracking](../../../docs/07-pose-tracking.md).

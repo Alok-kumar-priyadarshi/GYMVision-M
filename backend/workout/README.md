@@ -12,8 +12,6 @@ The 30 exercises, the workout plan, finished workouts and the history.
 | `GET /sessions/{session_id}` | One workout |
 | `DELETE /workout-data` | Delete everything of a user. Called by Auth |
 
-Details are in the [API contracts](../../docs/05-api-contracts.md).
-
 ## Set it up (only once)
 
 Create the databases and the `.env` file as described in the [main README](../../README.md). Then, in this folder:

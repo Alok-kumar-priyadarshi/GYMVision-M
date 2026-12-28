@@ -7,8 +7,6 @@ Short feedback after a workout. It is written by an AI model at Groq. Without a 
 | `POST /feedback` | Create or read the feedback for a workout |
 | `DELETE /feedback` | Delete the feedback of a user. Called by Auth |
 
-Details are in the [API contracts](../../docs/05-api-contracts.md).
-
 ## Set it up (only once)
 
 Create the databases and the `.env` file as described in the [main README](../../README.md). Then, in this folder:
